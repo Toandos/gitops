@@ -6,4 +6,4 @@ namespace: flux-system
 resources:
   - accounts
   - hosting
-  - reader
+  - library

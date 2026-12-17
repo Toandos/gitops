@@ -1,10 +1,10 @@
 apiVersion: kustomize.toolkit.fluxcd.io/v1
 kind: Kustomization
 metadata:
-  name: book-service
+  name: accounts-ui
 spec:
   interval: 10m
-  path: ./applications/services/book-service
+  path: ./domains/accounts/ui
   prune: true
   wait: true
   dependsOn:

@@ -4,7 +4,7 @@ metadata:
   name: reader-ui
 spec:
   interval: 10m
-  path: ./applications/ui/reader
+  path: ./domains/library/ui
   prune: true
   wait: true
   dependsOn:
